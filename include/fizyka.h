@@ -1,0 +1,6 @@
+#ifndef FIZYKAENGINE_FIZYKA_H
+#define FIZYKAENGINE_FIZYKA_H
+
+
+
+#endif
